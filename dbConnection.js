@@ -1,5 +1,4 @@
 import { Client } from "pg";
-import sqlValidator from "./utilities/sqlValidator.js";
 
 export default class DBConnection {
   #connectionConfig;

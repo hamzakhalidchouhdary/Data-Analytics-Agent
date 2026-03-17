@@ -26,7 +26,7 @@ This agent bridges that gap by allowing anyone to:
 
 ## 🎥 Demo
 
-*{TODO}*
+[Watch me](https://www.loom.com/share/dd521e7d976a49d2ae885ef6cc198dbe) for a quick tour
 
 ---
 
